@@ -51,25 +51,6 @@
         'patch',
       ],
     },
-    {
-      matchFileNames: [
-        '.github/actions/*.yml',
-      ],
-      matchPackageNames: [
-        'java-jdk',
-      ],
-      prBodyNotes: [
-        '> [!WARNING]',
-        '> **Keep CI and prod in sync.** The CI pipeline should remain as close to prod as possible. If you merge this pull request, please also update the Java version in `app/build.gradle.kts` accordingly:',
-        '> ```kotlin',
-        '> java {',
-        '>     toolchain {',
-        '>         languageVersion = JavaLanguageVersion.of(25)',
-        '>     }',
-        '> }',
-        '> ```',
-      ],
-    },
   ],
   labels: [
     'renovate',
