@@ -11,7 +11,7 @@ okhttp = "5.5.1"
 spring-boot = "4.2.0"
 spring-dependency-management = "1.1.7"
 zonky = "2.8.0"
-mxparser = "6.1.2"
+mxparser = "6.2.0"
 
 [libraries]
 jda = { module = "net.dv8tion:JDA", version.ref = "jda" }
